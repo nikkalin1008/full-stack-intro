@@ -4,3 +4,26 @@
     font-family: sans-serif;
     box-sizing: border-box;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: black;
+    font-size: 5px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-item a:hover {
+    color: gray;
+}
